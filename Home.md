@@ -1,1 +1,29 @@
 There is a lot I can learn from bitcoinbook and ethereumbook: https://github.com/ethereumbook/ethereumbook/blob/develop/01what-is.asciidoc
+
+- Preface
+- Introduction
+  - What Is Nervos?
+  - From Cypherpunk To Blockchain Money
+  - Smart Contracts
+  - Who Will Use Nervos?
+  - What is A Public Blockchain?
+  - The Idea Of Crypto Court
+  - Getting Started On Nervos CKB
+- How Nervos CKB Works
+  - Overview
+  - Making Transactions
+  - Cell Model
+  - Mining
+  - How To Setup Rust Implementation
+  - Interact with CKB
+- The CKB VM
+  - Overview
+  - Scripting
+  - Transaction Verification Flow
+- Economics
+  - How To Align The Interest Of All Parties
+  - The CKB Coin
+  - Mining Incentives
+- Smart Contracts
+  - Implement A Simple Layer2
+  - Hello World
