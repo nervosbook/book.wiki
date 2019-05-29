@@ -2,7 +2,7 @@
 
 - Preface
 - Introduction
-  - What Is Nervos?
+  - [What Is Nervos?](what-is)
   - From Cypherpunk To Blockchain Money
   - Smart Contracts
   - Who Will Use Nervos?
