@@ -24,6 +24,7 @@
   - Transaction Verification Flow
 - Economics
   - How To Align The Interest Of All Parties
+  - [Why NervosDao](dao)
   - The CKB Coin
   - Mining Incentives
 - Smart Contracts
