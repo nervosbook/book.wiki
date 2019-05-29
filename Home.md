@@ -1,4 +1,4 @@
-There is a lot I can learn from bitcoinbook and ethereumbook: https://github.com/ethereumbook/ethereumbook/blob/develop/01what-is.asciidoc
+## TOC
 
 - Preface
 - Introduction
@@ -27,3 +27,8 @@ There is a lot I can learn from bitcoinbook and ethereumbook: https://github.com
 - Smart Contracts
   - Implement A Simple Layer2
   - Hello World
+
+
+## Other Resources
+
+There is a lot I can learn from bitcoinbook and ethereumbook: https://github.com/ethereumbook/ethereumbook/blob/develop/01what-is.asciidoc
