@@ -16,6 +16,8 @@
   - Mining
   - How To Setup Rust Implementation
   - Interact with CKB
+  - The CKB Network
+  - The CKB Consensus
 - The CKB VM
   - Overview
   - Scripting
