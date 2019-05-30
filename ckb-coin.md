@@ -6,3 +6,4 @@
 - Nervos is designed to store data
   - CKB coins are used to claim the rights to occupy certain amount of data
   - NervosDao is used to collect rent
+  - Owning a coin is like owning a piece of land
