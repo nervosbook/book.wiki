@@ -25,7 +25,7 @@
 - Economics
   - How To Align The Interest Of All Parties
   - [Why NervosDao](dao)
-  - The CKB Coin
+  - [The CKB Coin](ckb-coin)
   - Mining Incentives
 - Smart Contracts
   - Implement A Simple Layer2
