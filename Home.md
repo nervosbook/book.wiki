@@ -36,3 +36,4 @@
 
 There is a lot I can learn from bitcoinbook and ethereumbook: https://github.com/ethereumbook/ethereumbook/blob/develop/01what-is.asciidoc
 - https://talk.nervos.org/t/first-class-asset/405
+- try to imitate the style of 罗辑思维 , send each word and each concept to the audience's ears, and make the content as easy to digest as a cross talk.
