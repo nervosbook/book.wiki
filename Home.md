@@ -31,6 +31,11 @@
   - Implement A Simple Layer2
   - Hello World
 
+## Targeted Audience
+
+- Programmers or people love tech who know nothing about Blockchain and want to learn
+- people who want to learn Nervos DApp Dev
+
 
 ## Other Resources
 
