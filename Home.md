@@ -1,3 +1,7 @@
+## 写作原则
+
+[[writing]]
+
 ## TOC
 
 - Preface
