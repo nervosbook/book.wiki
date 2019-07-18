@@ -49,3 +49,4 @@ There is a lot I can learn from bitcoinbook and ethereumbook: https://github.com
 - 关于全节点和存档节点
   - @janx 存档节点可能还需要一定程度的激励，有待研究
   - @happypeter CKB 的哲学是区分 history 和 state ，单独去控制 state explosion 。而这个哲学的前提应该是 history 能够得到妥善的存储。所以存档节点的激励问题恐怕是一个不能绕过的问题。
+- https://talk.nervos.org/t/macos-ruby-sdk-ckb/399
